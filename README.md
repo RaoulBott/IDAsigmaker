@@ -1,0 +1,2 @@
+# IDAsigmaker
+Generates IDA .sig
